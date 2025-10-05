@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/muyi/game/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -o CMakeFiles/maze_game.dir/src/main.cpp.o -c /home/muyi/game/src/main.cpp",
+  "file": "/home/muyi/game/src/main.cpp",
+  "output": "CMakeFiles/maze_game.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/muyi/game/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -o CMakeFiles/maze_game.dir/src/Game.cpp.o -c /home/muyi/game/src/Game.cpp",
+  "file": "/home/muyi/game/src/Game.cpp",
+  "output": "CMakeFiles/maze_game.dir/src/Game.cpp.o"
+},
+{
+  "directory": "/home/muyi/game/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -o CMakeFiles/maze_game.dir/src/Player.cpp.o -c /home/muyi/game/src/Player.cpp",
+  "file": "/home/muyi/game/src/Player.cpp",
+  "output": "CMakeFiles/maze_game.dir/src/Player.cpp.o"
+},
+{
+  "directory": "/home/muyi/game/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -o CMakeFiles/maze_game.dir/src/Map.cpp.o -c /home/muyi/game/src/Map.cpp",
+  "file": "/home/muyi/game/src/Map.cpp",
+  "output": "CMakeFiles/maze_game.dir/src/Map.cpp.o"
+},
+{
+  "directory": "/home/muyi/game/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -o CMakeFiles/maze_game.dir/src/Utils.cpp.o -c /home/muyi/game/src/Utils.cpp",
+  "file": "/home/muyi/game/src/Utils.cpp",
+  "output": "CMakeFiles/maze_game.dir/src/Utils.cpp.o"
+}
+]

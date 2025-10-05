@@ -1,0 +1,3 @@
+/home/muyi/game/build/CMakeFiles/maze_game.dir
+/home/muyi/game/build/CMakeFiles/edit_cache.dir
+/home/muyi/game/build/CMakeFiles/rebuild_cache.dir
